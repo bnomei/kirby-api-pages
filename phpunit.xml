@@ -8,6 +8,7 @@
         <testsuite name="PLUGIN">
             <directory suffix="Test.php">./tests</directory>
             <exclude>./tests/kirby</exclude>
+            <exclude>./tests/kirby6</exclude>
         </testsuite>
     </testsuites>
     <php>
@@ -15,11 +16,6 @@
         <env name="CACHE_DRIVER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
     </php>
-    <coverage>
-        <report>
-            <clover outputFile="tests/clover.xml"/>
-        </report>
-    </coverage>
     <source>
         <include>
             <directory suffix=".php">classes</directory>
